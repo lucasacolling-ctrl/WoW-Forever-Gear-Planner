@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: WoW Forever Gear Planner Companion
+## Notes: In-game gear, farm route, and attunement companion
+## Version: 0.5.0
+## SavedVariablesPerCharacter: WFGPCharacter
+Attunement.lua
+Talents.lua
+Guides.lua
+DesktopSync.lua
+Recommendations.lua
+Planner.lua
